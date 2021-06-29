@@ -15,7 +15,7 @@ Applies a down force on the car to simulate better aerodynamics. You'd normally 
 ### MidAirStabilization
 A pretty arcadish feature that tries to ensure that the vehicle lands flat on the ground. When the vehicle is in the air it applies counter torque based on the orientation. 
 
-### MidAirStabilization
+### MidAirSteering
 Another arcasish feature that allows the vehicle to be steered in air.
 
 ### MaxSteerAndleVsSpeed
@@ -23,3 +23,6 @@ Used to mimic real life driving by changing the max angle by which the wheels wi
 
 ### TorkWheelViewSync
 Synchronises the wheel meshes with the rotation and position of their respective `TorkWheel` objects.
+
+### SimpleSoundController
+Very simplified placeholder Sound controller until drivetrain behavior is done (example provided)
